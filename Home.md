@@ -7,6 +7,14 @@ Pip will default to install the CPU version of PyTorch and torchvision for you, 
 You will see two URLs being generated for the app. You can use the local URL if you only want to use the app on your own machine, and you can use the public URL to let people access the app from the internet. 
 
 ### Usage
+#### Command line arguments
+* ```-h``` or ```--help```:show all command line options
+* ```--share```:expose the web app to public
+* ```--inbrowser```:open the web app in browser
+* ```--port [PORT]```:specify the server port, random if not specified
+* ```--model_dir [PATH]```:specify the models folder containing yolov8 and line art models 
+
+
 #### Character Detection
 The Inference tab is for character detection based on YOLOv8. This either extracts frames that contain anime characters from a video or show detection result on a video. <br><br>
 
